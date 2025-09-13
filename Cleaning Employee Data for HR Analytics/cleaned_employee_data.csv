@@ -1,0 +1,9 @@
+Employee_ID,Name,Department,Annual_Salary,Start_Date
+1,John,IT,60000.0,2021-06-01
+2,Jane,HR,55000.0,2020-09-15
+3,Mike,IT,62500.0,
+4,Sara,Finance,70000.0,2019-12-10
+5,Chris,Unknown,65000.0,2022-07-20
+6,,IT,60000.0,2023-03-01
+7,David,HR,62500.0,2021-01-01
+7,David,HR,70000.0,2021-01-01

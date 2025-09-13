@@ -1,0 +1,8 @@
+Customer_ID,Name,Age,Email,Registration_Date,Total_Spending
+101,Alice,25.0,alice@mail.com,2024-01-01,500.0
+102,Bob,30.0,bob@mail.com,2024-02-15,650.0
+103,Charlie,31.2,charlie@mail.com,2024-03-20,700.0
+105,,32.0,eve@mail.com,,600.0
+106,Eve,29.0,eve@mail.com,2024-06-05,350.0
+107,Frank,31.2,frank@mail.com,2024-07-22,800.0
+107,Frank,40.0,frank@mail.com,2024-07-22,800.0

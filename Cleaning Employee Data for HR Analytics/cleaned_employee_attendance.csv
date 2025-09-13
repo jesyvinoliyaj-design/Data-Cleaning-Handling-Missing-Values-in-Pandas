@@ -1,0 +1,8 @@
+Employee_ID,Employee_Name,Attendance_Date,Check_In_Time,Check_Out_Time,Department
+101,Alice,2025-01-01,09:00:00,17:00:00,IT
+102,Bob,2025-01-01,09:15:00,17:05:00,HR
+103,Charlie,2025-01-01,09:15:00,17:10:00,IT
+104,David,2025-01-01,08:55:00,17:20:00,Finance
+106,Unknown,2025-01-01,09:00:00,17:30:00,IT
+107,Grace,2025-01-01,09:20:00,17:30:00,Finance
+105,Eva,2025-01-02,09:10:00,17:20:00,HR

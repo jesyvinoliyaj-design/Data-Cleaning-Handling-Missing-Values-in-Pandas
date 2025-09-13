@@ -1,0 +1,10 @@
+Product_ID,Product_Name,Category,Price,Sales_Amount,Customer_Location,Purchase_Date,Payment_Method
+101.0,Laptop,Electronics,1200.0,1200,New York,2025-01-10,Credit Card
+102.0,Smartphone,Electronics,800.0,1600,,2025-01-12,Csh
+103.0,Tablet,Electronics,450.0,900,Chicago,,Debit Card
+104.0,Chair,Furniture,150.0,300,New York,2025-01-15,Credit Card
+105.0,Desk,Furniture,300.0,600,,2025-01-18,Cash
+,Monitor,Electronics,400.0,400,Los Angeles,2025-01-20,Crd Card
+106.0,Headphones,Electronics,,200,New York,,Debit Card
+107.0,Keyboard,Electronics,50.0,50,,2025-01-25,Cash
+107.0,Keyboard,Electronics,50.0,50,,2025-01-25,Cash
